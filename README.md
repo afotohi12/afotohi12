@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Alireza 👋
 
-<!--
-**afotohi12/afotohi12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Delphi Developer specialized in business applications.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Delphi / RAD Studio
+- SQL Server
+- FireDAC
+- Desktop Applications
+
+## Current Project
+
+### Warehouse Management System
+
+A professional WMS built with:
+
+- Delphi
+- SQL Server
+- FireDAC
+
+Features:
+
+- Product Management
+- Categories & Units
+- Inventory Management
+- Purchase & Sales Modules
+- Transaction-based Database Operations
