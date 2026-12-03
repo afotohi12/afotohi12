@@ -8,6 +8,7 @@ Delphi Developer specialized in business applications.
 - SQL Server
 - FireDAC
 - Desktop Applications
+- Mobile Applications
 
 ## Current Project
 
